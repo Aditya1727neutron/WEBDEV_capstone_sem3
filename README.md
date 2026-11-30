@@ -1009,19 +1009,3 @@ npm run build
 
 ---
 
-## Screenshots
-
-- *Landing Page & Specialist Finder:* `[Add screenshot here]`
-- *Patient Slot Booking & Razorpay Checkout:* `[Add screenshot here]`
-- *Live Socket.io Queue Tracker & Reception Board:* `[Add screenshot here]`
-- *Doctor Consultation & PDF Digital Prescription:* `[Add screenshot here]`
-- *Admin Recharts Analytics Dashboard:* `[Add screenshot here]`
-
----
-
-## Deployment Links
-
-- **Frontend (Vercel):** `[Add Vercel URL after deployment]`
-- **Backend API (Render):** `[Add Render URL after deployment]`
-- **Swagger Docs (Render):** `[Add Render URL + /api/docs]`
-- **Database:** MongoDB Atlas
